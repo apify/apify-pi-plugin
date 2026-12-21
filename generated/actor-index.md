@@ -86,7 +86,7 @@
 | Actor | Tier | Best for |
 |-------|------|----------|
 | harvestapi/linkedin-profile-search | community | find profiles |
-| harvestapi/linkedin-profile-scraper | community | profile with email |
+| harvestapi/linkedin-profile-scraper | community | profile details |
 | harvestapi/linkedin-company | community | company details |
 | harvestapi/linkedin-company-employees | community | employee lists |
 | harvestapi/linkedin-company-posts | community | company page posts |
@@ -104,7 +104,7 @@
 | apimaestro/linkedin-post-reshares | community | post reshares |
 | apimaestro/linkedin-post-detail | community | post details |
 | apimaestro/linkedin-profile-full-sections-scraper | community | full profile data |
-| dev_fusion/linkedin-profile-scraper | community | mass scraping + email |
+| dev_fusion/linkedin-profile-scraper | community | bulk profile details |
 
 ## Google Maps
 
@@ -154,6 +154,15 @@
 | tri_angle/cargurus-zipcode-search-scraper | apify | CarGurus listings |
 | tri_angle/carmax-zipcode-search-scraper | apify | Carmax listings |
 
+## E-commerce
+
+| Actor | Tier | Best for |
+|-------|------|----------|
+| apify/e-commerce-scraping-tool | apify | any store by URL; keyword search on Amazon, eBay, Walmart, Alza, Allegro, 80+ retailers |
+| junglee/Amazon-crawler | apify | Amazon products and offers |
+| tri_angle/e-commerce-product-matching-tool | apify | same product across stores |
+| zen-studio/aliexpress-scraper | community | AliExpress products |
+
 ## SEO tools
 
 | Actor | Tier | Best for |
@@ -174,7 +183,6 @@
 | apify/web-scraper | apify | general web scraping |
 | apify/cheerio-scraper | apify | fast HTML parsing |
 | apify/playwright-scraper | apify | JS-heavy sites |
-| apify/camoufox-scraper | apify | anti-bot sites |
 | apify/sitemap-extractor | apify | sitemap URLs |
 | lukaskrivka/article-extractor-smart | community | article extraction |
 
@@ -188,7 +196,6 @@
 | tri_angle/truth-scraper | apify | Truth Social |
 | tri_angle/social-media-finder | apify | cross-platform search |
 | tri_angle/website-changes-detector | apify | website monitoring |
-| tri_angle/e-commerce-product-matching-tool | apify | product matching |
 | trudax/reddit-scraper-lite | community | Reddit posts |
 | janbuchar/github-contributors-scraper | community | GitHub contributors |
 
@@ -198,6 +205,5 @@
 |-------|------|----------|
 | apify/social-media-leads-analyzer | apify | emails from websites |
 | apify/social-media-hashtag-research | apify | cross-platform hashtags |
-| apify/e-commerce-scraping-tool | apify | product data enrichment |
 | vdrmota/contact-info-scraper | community | contact extraction |
 | code_crafter/leads-finder | community | B2B leads |
